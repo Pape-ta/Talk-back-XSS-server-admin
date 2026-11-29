@@ -1,0 +1,4 @@
+
+# This command reflect exploit:
+
+curl --request POST 'https://github.com/' --data {"Object.json":"json.encode(document.write('$:[connect-src/]':'Know-how cup of coffè'))"}'"-'
